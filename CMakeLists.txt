@@ -147,7 +147,7 @@ else()
     add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060B00)
 endif()
 ecm_set_disabled_deprecation_versions(QT 6.13.0
-    KF 6.32.0
+    KF 6.33.0
 )
 if(OPTION_SELENIUMWEBDRIVER_SUPPORT)
     find_package(SeleniumWebDriverATSPI)
