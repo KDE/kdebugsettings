@@ -27,6 +27,7 @@
         "Description[sr]": "Подешавање поставки категорија исправљања",
         "Description[tr]": "Hata ayıklama kategorisi ayarlarını yapılandırın",
         "Description[uk]": "Налаштовування параметрів категорій діагностики",
+        "Description[uz]": "Sozlaş toifalari parametrlarini sozlaş",
         "Description[zh_CN]": "配置调试类别设置",
         "Description[zh_TW]": "調整除錯分類設定",
         "Icon": "kdebugsettings",
@@ -55,6 +56,7 @@
         "Name[sr]": "Исправљачке поставке",
         "Name[tr]": "Hata Ayıklama Ayarları",
         "Name[uk]": "Параметри діагностики",
+        "Name[uz]": "Sozlaş parametrlari",
         "Name[zh_CN]": "调试设置",
         "Name[zh_TW]": "除錯設定"
     },
@@ -84,6 +86,7 @@
     "X-KDE-Keywords[sr]": "debug,categories,исправљање,категорије",
     "X-KDE-Keywords[tr]": "hata ayıkla,kategoriler,debug,categories",
     "X-KDE-Keywords[uk]": "debug,categories,діагностика,категорії",
+    "X-KDE-Keywords[uz]": "sozlaş,toifalar",
     "X-KDE-Keywords[zh_CN]": "debug,categories,tiaoshi,leibie,调试,类别",
     "X-KDE-Keywords[zh_TW]": "除錯,偵錯,分類",
     "X-KDE-System-Settings-Parent-Category": "system-administration",
