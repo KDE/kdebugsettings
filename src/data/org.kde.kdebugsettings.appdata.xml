@@ -54,6 +54,7 @@
   <name xml:lang="tr">K Hata Ayıklama Ayarları</name>
   <name xml:lang="ug">K سازلاش تەڭشىكى</name>
   <name xml:lang="uk">Параметри KDebug</name>
+  <name xml:lang="uz">KDebugSettings</name>
   <name xml:lang="zh-CN">KDebugSettings</name>
   <name xml:lang="zh-TW">KDebugSettings</name>
   <summary>Set which debug messages are shown</summary>
@@ -98,6 +99,7 @@
   <summary xml:lang="sv">Ställ in vilka felsökningsmeddelanden som visas</summary>
   <summary xml:lang="tr">Hangi hata ayıklama iletilerinin gösterileceğini ayarlayın</summary>
   <summary xml:lang="uk">Визначення того, які з діагностичних повідомлень буде показано</summary>
+  <summary xml:lang="uz">Qaysi sozlaş xabarlari körsatilişini belgilang</summary>
   <summary xml:lang="zh-CN">设置显示哪些调试消息</summary>
   <summary xml:lang="zh-TW">設定要顯示哪些除錯訊息</summary>
   <description>
@@ -145,6 +147,7 @@
     <p xml:lang="sv">KDebugSettings redigerar vilka kategorier i QLoggingCategory som visas. QLoggingCategory skriver ut meddelanden på terminalen åt program, och du kan definiera vilka program som visar meddelanden såsom information, varningar eller kritiska fel för att hjälpa till att felsöka Qt-program.</p>
     <p xml:lang="tr">K Hata Ayıklama Ayarları, hangi QLoggingCategory’nin görüntüleneceğini düzenler. QLoggingCategory, uygulamalar için konsolda iletiler yazdırır ve hangi uygulamaların Qt uygulamalarında hata ayıklamaya yardımcı olmak için bilgi, uyarı veya kritik hatalar için iletiler görüntüleyeceğini tanımlayabilirsiniz.</p>
     <p xml:lang="uk">За допомогою програми «Параметри KDebug» можна визначити, які дані з QLoggingCategory буде показано. QLoggingCategory виводить повідомлення до консолі для програм, а ви можете визначити, для яких програм слід показувати повідомлення з відомостями, попередженнями або критичними помилками. Ці повідомлення допоможуть вам діагностувати причини проблем із програмами на основі Qt.</p>
+    <p xml:lang="uz">KDebugSettings qaysi QLoggingCategory körsatilişini tahrirlaydi. QLoggingCategory ilovalar uçun konsolga xabarlarni çop etadi va siz Qt ilovalarini sozlaşga yordam beriş uçun qaysi ilovalar maʼlumot, ogohlantiriş yoki kritik xatolar haqidagi xabarlarni körsatişini belgilaşingiz mumkin.</p>
     <p xml:lang="zh-CN">KDebugSettings 用于编辑显示的 QLoggingCategory 项。QLoggingCategory 在命令行终端中输出应用程序消息，你可以指定哪些应用程序显示信息、警告、关键错误等消息，以便对 Qt 应用程序进行调试。</p>
     <p xml:lang="zh-TW">KDebugSettings 編輯哪些 QLoggingCategory 紀錄類別要被顯示。QLoggingCategory 為應用程式在主控台顯示訊息，而您可以定義應用程式是否顯示資訊、警告或嚴重錯誤，來幫助除錯 Qt 應用程式。</p>
   </description>
@@ -208,6 +211,7 @@
       <caption xml:lang="sv">KDebugSettings huvudfönster</caption>
       <caption xml:lang="tr">K Hata Ayıklama Ayarları ana penceresi.</caption>
       <caption xml:lang="uk">Головне вікно KDebugSettings.</caption>
+      <caption xml:lang="uz">KDebugSettings ning asosiy oynasi.</caption>
       <caption xml:lang="zh-CN">KDebugSettings 的主窗口。</caption>
       <caption xml:lang="zh-TW">KDebugSettings 的主視窗。</caption>
       <image>https://cdn.kde.org/screenshots/kdebugsettings/kdebugsettings.png</image>
@@ -247,6 +251,7 @@
         <p xml:lang="sv">Nya funktioner:</p>
         <p xml:lang="tr">Yeni özellikler:</p>
         <p xml:lang="uk">Нові можливості:</p>
+        <p xml:lang="uz">Yangi imkoniyatlar:</p>
         <p xml:lang="zh-CN">新特性：</p>
         <p xml:lang="zh-TW">新功能：</p>
         <ul>
@@ -277,6 +282,7 @@
           <li xml:lang="sv">Lägg till en förhandsgranskningsknapp som visar filen qtlogging.ini som ska genereras, innan den sparas.</li>
           <li xml:lang="tr">Kaydetme öncesi, üretilen qtlogging.ini dosyasını gösteren bir Ön İzleme düğmesi eklendi.</li>
           <li xml:lang="uk">Додано кнопку попереднього перегляду, натискання якої призведе до показу файла qtlogging.ini, який буде створено, перш ніж його буде збережено.</li>
+          <li xml:lang="uz">Saqlaşdan oldin yaratiladigan qtlogging.ini faylini körsatuvçi «Oldindan köriş» tugmasini qöşiş.</li>
           <li xml:lang="zh-CN">添加一个预览按钮，用于在保存前显示将要生成的 qtlogging.ini 文件。</li>
           <li xml:lang="zh-TW">新增預覽按鈕來在儲存前顯示將會產生的 qtlogging.ini 檔案。</li>
           <li>Add a --list command line option showing the list of known logging categories.</li>
@@ -306,6 +312,7 @@
           <li xml:lang="sv">Lägg till kommandoradsväljaren --list som visar en lista över kända loggningskategorier.</li>
           <li xml:lang="tr">Bilinen günlükleme kategorilerini gösteren bir --list komut satırı seçeneği eklendi.</li>
           <li xml:lang="uk">Додано параметр командного рядка --list, за допомогою якого можна переглянути список відомих програмі категорій журналювання.</li>
+          <li xml:lang="uz">Maʼlum jurnallaş toifalari röyxatini körsatuvçi --list buyruq satri parametrini qöşiş.</li>
           <li xml:lang="zh-CN">添加一个 --list 命令行选项，用于显示已知的日志类别列表。</li>
           <li xml:lang="zh-TW">新增 --list 指令列選項來列出已知紀錄類別的清單。</li>
           <li>Add a warning when qtlogging.ini is modified outside the application, with an action for reloading it.</li>
@@ -335,6 +342,7 @@
           <li xml:lang="sv">Lägg till en varning när qtlogging.ini ändras utanför programmet, samt ett alternativ för att uppdatera filen.</li>
           <li xml:lang="tr">qtlogging.ini dosyası uygulamanın dışında güncellenmişse bir uyarı gösteriliyor; ayrıca dosyayı yeniden yükleme seçeneği de var.</li>
           <li xml:lang="uk">Додано попередження про внесення змін до qtlogging.ini сторонньою програмою із кнопкою для перезавантаження файла.</li>
+          <li xml:lang="uz">qtlogging.ini ilovadan taşqarida özgartirilganda uni qayta yuklaş amali bilan ogohlantiriş qöşiş.</li>
           <li xml:lang="zh-CN">当 qtlogging.ini 在应用程序外部被修改时，添加警告提示，并提供重新加载该文件的操作。</li>
           <li xml:lang="zh-TW">當 qtlogging.ini 在應用程式外被修改時顯示警告，並提供重新載入該檔案的動作。</li>
         </ul>
