@@ -1,0 +1,610 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdebugsettings\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 22:37+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/apps/main.cpp:47
+#, kde-format
+msgid "KDebugSettings"
+msgstr "KDebugSettings"
+
+#: src/apps/main.cpp:49
+#, kde-format
+msgid "Configure debug settings"
+msgstr "Sozlaş parametrlarini sozlaş"
+
+#: src/apps/main.cpp:51
+#, kde-format
+msgid "(c) 2015-%1 kdebugsettings authors"
+msgstr "(c) 2015-%1 kdebugsettings mualliflari"
+
+#: src/apps/main.cpp:52
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: src/apps/main.cpp:52
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: src/apps/main.cpp:76
+#, kde-format
+msgid "List of categories:"
+msgstr "Toifalar röyxati:"
+
+#: src/apps/main.cpp:87 src/apps/main.cpp:98 src/apps/main.cpp:111
+#, kde-format
+msgid "Impossible to change debug mode"
+msgstr "Sozlaş rejimini özgartiriş imkonsiz"
+
+#: src/apps/main.cpp:116
+#, kde-format
+msgid "--debug-mode requires at least one logging category name."
+msgstr "--debug-mode kamida bitta jurnallaş toifasi nomini talab qiladi."
+
+#: src/core/kdebugsettingscommandlineparser.cpp:22
+#, kde-format
+msgid ""
+"Enable QStandardPaths test mode, i.e. read/write settings used by unittests"
+msgstr ""
+"QStandardPaths sinov rejimini yoqiş, yaʼni modul testlari tomonidan "
+"işlatiladigan öqiş/yoziş sozlamalari"
+
+#: src/core/kdebugsettingscommandlineparser.cpp:26
+#, kde-format
+msgid "Show categories list."
+msgstr "Toifalar röyxatini körsatiş."
+
+#: src/core/kdebugsettingscommandlineparser.cpp:31
+#, kde-format
+msgid "Activate full debug for all modules."
+msgstr "Barça modullar uçun töliq sozlaşni faollaştiriş."
+
+#: src/core/kdebugsettingscommandlineparser.cpp:35
+#, kde-format
+msgid "Disable full debug for all modules."
+msgstr "Barça modullar uçun töliq sozlaşni öçiriş."
+
+#: src/core/kdebugsettingscommandlineparser.cpp:40
+#, kde-format
+msgid "Change debug mode as console (in console)"
+msgstr "Sozlaş rejimini konsol sifatida özgartiriş (konsolda)"
+
+#: src/core/kdebugsettingscommandlineparser.cpp:43
+#, kde-format
+msgid ""
+"Specify logging category name that you want to change debug mode (in console)"
+msgstr ""
+"Sozlaş rejimini özgartirmoqçi bölgan jurnallaş toifasi nomini körsating "
+"(konsolda)"
+
+#: src/core/kdebugsettingsutil.cpp:413
+#, kde-format
+msgid "Full Debug"
+msgstr "Töliq sozlaş"
+
+#: src/core/kdebugsettingsutil.cpp:416
+#, kde-format
+msgid "Info"
+msgstr "Maʼlumot"
+
+#: src/core/kdebugsettingsutil.cpp:419
+#, kde-format
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: src/core/kdebugsettingsutil.cpp:422
+#, kde-format
+msgid "Critical"
+msgstr "Juda muhim (Kritik)"
+
+#: src/core/kdebugsettingsutil.cpp:425
+#, kde-format
+msgid "Off"
+msgstr "Öçirilgan"
+
+#: src/core/kdebugsettingsutil.cpp:428 src/core/loggingcategory.cpp:147
+#, kde-format
+msgid "Undefined"
+msgstr "Noaniq"
+
+#: src/core/loggingcategory.cpp:116
+#, kde-format
+msgid "Category name: %1"
+msgstr "Toifa nomi: %1"
+
+#: src/core/loggingcategory.cpp:118
+#, kde-format
+msgid "Identifier: %1"
+msgstr "Identifikator: %1"
+
+#: src/core/loggingcategory.cpp:120
+#, kde-format
+msgid "Default Severity: %1"
+msgstr "Andoza jiddiylik: %1"
+
+#: src/core/loggingcategory.cpp:129
+#, kde-format
+msgid "All Debug Messages"
+msgstr "Barça sozlaş xabarlari"
+
+#: src/core/loggingcategory.cpp:132
+#, kde-format
+msgid "Info Messages"
+msgstr "Maʼlumot xabarlari"
+
+#: src/core/loggingcategory.cpp:135
+#, kde-format
+msgid "Warning Messages"
+msgstr "Ogohlantiriş xabarlari"
+
+#: src/core/loggingcategory.cpp:138
+#, kde-format
+msgid "Debug Messages"
+msgstr "Sozlaş xabarlari"
+
+#: src/core/loggingcategory.cpp:141
+#, kde-format
+msgid "Critical Messages"
+msgstr "Kritik xabarlar"
+
+#: src/core/loggingcategory.cpp:144
+#, kde-format
+msgid "No Debug Messages"
+msgstr "Sozlaş xabarlari yöq"
+
+#: src/kcm/ui/CustomRulesPage.qml:14
+#, kde-format
+msgctxt "@title"
+msgid "Custom Rules"
+msgstr "Maxsus qoidalar"
+
+#: src/kcm/ui/CustomRulesPage.qml:70
+#, kde-format
+msgctxt "@action add custom rule"
+msgid "Add Rule…"
+msgstr "Qoida qöşiş…"
+
+#: src/kcm/ui/CustomRulesPage.qml:82
+#, kde-format
+msgctxt "@action edit custom rule"
+msgid "Edit Rule…"
+msgstr "Qoidani tahrirlaş…"
+
+#: src/kcm/ui/CustomRulesPage.qml:93
+#, kde-format
+msgctxt "@action remove custom rule"
+msgid "Remove Rule"
+msgstr "Qoidani olib taşlaş"
+
+#: src/kcm/ui/CustomRulesPage.qml:101
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Rule"
+msgstr "Qoidani olib taşlaş"
+
+#: src/kcm/ui/CustomRulesPage.qml:102
+#, kde-format
+msgid "Are you sure you want to remove rule ?"
+msgstr "Haqiqatan ham qoidani olib taşlaşni xohlaysizmi?"
+
+#: src/kcm/ui/EditCustomRuleDialog.qml:11
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Custom Rule"
+msgstr "Maxsus qoidani tahrirlaş"
+
+#: src/kcm/ui/EditCustomRuleDialog.qml:11
+#, kde-format
+msgctxt "@title:window"
+msgid "Create Custom Rule"
+msgstr "Maxsus qoida yaratiş"
+
+#: src/kcm/ui/EditCustomRuleDialog.qml:29
+#, kde-format
+msgctxt "@label:button"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/kcm/ui/EditCustomRuleDialog.qml:42
+#: src/widgets/configurecustomsettingwidget.cpp:29
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Category:"
+msgstr "Toifa:"
+
+#: src/kcm/ui/EditCustomRuleDialog.qml:51
+#: src/widgets/configurecustomsettingwidget.cpp:42
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Type:"
+msgstr "Turi:"
+
+#: src/kcm/ui/EditCustomRuleDialog.qml:62
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: src/kcm/ui/EnvironmentVariableRulesPage.qml:12
+#, kde-format
+msgctxt "@title"
+msgid "Rules Settings with Environment Variable"
+msgstr "Muhit özgaruvçisi bilan qoidalar sozlamalari"
+
+#: src/kcm/ui/EnvironmentVariableRulesPage.qml:21
+#: src/widgets/environmentplaintextedit.cpp:43
+#, kde-format
+msgid ""
+"No rules have been defined in the environment variable \"QT_LOGGING_RULES\"."
+msgstr "«QT_LOGGING_RULES» muhit özgaruvçisida heç qanday qoida aniqlanmagan."
+
+#: src/kcm/ui/KDEApplicationRulesPage.qml:14
+#, kde-format
+msgctxt "@title"
+msgid "KDE Application Rules"
+msgstr "KDE ilovasi qoidalari"
+
+#: src/kcm/ui/main.qml:18
+#, kde-format
+msgctxt "@action"
+msgid "Show KDE Application Categories"
+msgstr "KDE ilovasi toifalarini körsatiş"
+
+#: src/kcm/ui/main.qml:25
+#, kde-format
+msgctxt "@action"
+msgid "Show Custom Categories"
+msgstr "Maxsus toifalarni körsatiş"
+
+#: src/kcm/ui/main.qml:32
+#, kde-format
+msgctxt "@action"
+msgid "Show Environment Categories"
+msgstr "Muhit toifalarini körsatiş"
+
+#: src/widgets/categorywarning.cpp:16
+#, kde-format
+msgid ""
+"A custom rule '*=true' or '*=false' is present, which may override more "
+"specific rules. It is better to remove it."
+msgstr ""
+"'*=true' yoki '*=false' maxsus qoidasi mavjud bölib, u aniqroq qoidalarni "
+"bekor qilişi mumkin. Uni olib taşlagan maʼqul."
+
+#: src/widgets/configurecustomsettingdialog.cpp:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Add custom rule"
+msgstr "Maxsus qoida qöşiş"
+
+#: src/widgets/configurecustomsettingdialog.cpp:42
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit custom rule"
+msgstr "Maxsus qoidani tahrirlaş"
+
+#: src/widgets/configurecustomsettingwidget.cpp:24
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: src/widgets/customdebuglistview.cpp:48
+#, kde-format
+msgctxt "@action"
+msgid "Add Rule…"
+msgstr "Qoida qöşiş…"
+
+#: src/widgets/customdebuglistview.cpp:50
+#, kde-format
+msgctxt "@action"
+msgid "Edit Rule"
+msgstr "Qoidani tahrirlaş"
+
+#: src/widgets/customdebuglistview.cpp:56
+#: src/widgets/customdebuglistview.cpp:94
+#, kde-format
+msgid "Remove Rule"
+msgid_plural "Remove Rules"
+msgstr[0] "Qoidani olib taşlaş"
+msgstr[1] "Qoidalarni olib taşlaş"
+
+#: src/widgets/customdebuglistview.cpp:89
+#, kde-format
+msgid "Do you want to remove this rule?"
+msgid_plural "Do you want to remove these %1 rules?"
+msgstr[0] "Uşbu qoidani olib taşlaşni xohlaysizmi?"
+msgstr[1] "Uşbu %1 ta qoidani olib taşlaşni xohlaysizmi?"
+
+#: src/widgets/customdebugsettingspage.cpp:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit…"
+msgstr "Tahrirlaş…"
+
+#: src/widgets/customdebugsettingspage.cpp:25
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove…"
+msgstr "Olib taşlaş…"
+
+#: src/widgets/customdebugsettingspage.cpp:41
+#: src/widgets/kdeapplicationdebugsettingpage.cpp:32
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: src/widgets/customdebugsettingspage.cpp:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Add…"
+msgstr "Qöşiş…"
+
+#: src/widgets/environmentsettingsrulespage.cpp:31
+#, kde-format
+msgid ""
+"These rules cannot be edited with this application. You need to set them in "
+"QT_LOGGING_RULES variable directly."
+msgstr ""
+"Uşbu qoidalarni bu ilova yordamida tahrirlab bölmaydi. Ularni töğridan-töğri "
+"QT_LOGGING_RULES özgaruvçisida örnatişingiz kerak."
+
+#: src/widgets/environmentsettingsrulespage.cpp:33
+#, kde-format
+msgid "Current rules:"
+msgstr "Joriy qoidalar:"
+
+#: src/widgets/groupmanagementdialog.cpp:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Manage Group"
+msgstr "Guruhni boşqariş"
+
+#: src/widgets/groupmanagementwidget.cpp:52
+#: src/widgets/groupmanagementwidget.cpp:55
+#: src/widgets/groupmanagementwidget.cpp:57
+#, kde-format
+msgid "Export Group"
+msgstr "Guruhni eksport qiliş"
+
+#: src/widgets/groupmanagementwidget.cpp:55
+#, kde-format
+msgid "Group exported to %1"
+msgstr "Guruh %1 ga eksport qilindi"
+
+#: src/widgets/groupmanagementwidget.cpp:57
+#, kde-format
+msgid "Impossible to export group '%2' to '%1'"
+msgstr "«%2» guruhini «%1» ga eksport qilib bölmadi"
+
+#: src/widgets/groupmanagementwidget.cpp:70
+#: src/widgets/groupmanagementwidget.cpp:75
+#, kde-format
+msgctxt "@title:window"
+msgid "Rename Group"
+msgstr "Guruh nomini özgartiriş"
+
+#: src/widgets/groupmanagementwidget.cpp:70
+#, kde-format
+msgid "New Name:"
+msgstr "Yangi nom:"
+
+#: src/widgets/groupmanagementwidget.cpp:75
+#, kde-format
+msgid "Impossible to rename group as '%1'."
+msgstr "Guruh nomini «%1» ga özgartirib bölmadi."
+
+#: src/widgets/groupmanagementwidget.cpp:91
+#, kde-format
+msgctxt "@action"
+msgid "Rename Group…"
+msgstr "Guruh nomini özgartiriş…"
+
+#: src/widgets/groupmanagementwidget.cpp:95
+#, kde-format
+msgctxt "@action"
+msgid "Export Group…"
+msgstr "Guruhni eksport qiliş…"
+
+#: src/widgets/groupmanagementwidget.cpp:100
+#, kde-format
+msgctxt "@action"
+msgid "Remove Groups"
+msgstr "Guruhlarni olib taşlaş"
+
+#: src/widgets/groupmanagementwidget.cpp:106
+#, kde-format
+msgid "Impossible to remove '%1'"
+msgstr "«%1» ni olib taşlab bölmadi"
+
+#: src/widgets/groupmanagementwidget.cpp:106
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Group"
+msgstr "Guruhni olib taşlaş"
+
+#: src/widgets/kdeapplicationdebugsettingpage.cpp:22
+#, kde-format
+msgctxt "@action:button"
+msgid "Enable All Debug"
+msgstr "Barça sozlaşni yoqiş"
+
+#: src/widgets/kdeapplicationdebugsettingpage.cpp:23
+#, kde-format
+msgctxt "@action:button"
+msgid "Turn Off Debug"
+msgstr "Sozlaşni öçiriş"
+
+#: src/widgets/kdeapplicationdebugsettingpage.cpp:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Turn Off All Messages"
+msgstr "Barça xabarlarni öçiriş"
+
+#: src/widgets/kdebugsettingsdialog.cpp:70
+#, kde-format
+msgid "KDE Application"
+msgstr "KDE ilovasi"
+
+#: src/widgets/kdebugsettingsdialog.cpp:71
+#, kde-format
+msgid "Custom Rules"
+msgstr "Maxsus qoidalar"
+
+#: src/widgets/kdebugsettingsdialog.cpp:72
+#, kde-format
+msgid "Rules Settings With Environment Variable"
+msgstr "Muhit özgaruvçisi bilan qoidalar sozlamalari"
+
+#: src/widgets/kdebugsettingsdialog.cpp:80
+#, kde-format
+msgctxt "@action:button"
+msgid "Preview…"
+msgstr "Oldindan köriş…"
+
+#: src/widgets/kdebugsettingsdialog.cpp:86 src/widgets/savetoolbutton.cpp:16
+#, kde-format
+msgid "Save As…"
+msgstr "Boşqa nom bilan saqlaş…"
+
+#: src/widgets/kdebugsettingsdialog.cpp:99
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert…"
+msgstr "Qöyiş…"
+
+#: src/widgets/kdebugsettingsdialog.cpp:183
+#, kde-format
+msgid "'%1' cannot be opened. Please verify it."
+msgstr "«%1» ni oçib bölmaydi. Iltimos, uni tekşiring."
+
+#: src/widgets/kdebugsettingsdialog.cpp:208
+#, kde-format
+msgid "Insert Categories"
+msgstr "Toifalarni qöyiş"
+
+#: src/widgets/kdebugsettingsdialog.cpp:208
+#, kde-format
+msgid "Categories Files"
+msgstr "Toifalar fayllari"
+
+#: src/widgets/kdebugsettingsdialog.cpp:222
+#, kde-format
+msgid "Categories from file '%1' inserted."
+msgstr "«%1» faylidan toifalar qöyildi."
+
+#: src/widgets/kdebugsettingsdialog.cpp:222
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Categories"
+msgstr "Toifalarni qöyiş"
+
+#: src/widgets/kdebugsettingsdialog.cpp:230
+#, kde-format
+msgctxt "@title:window"
+msgid "Group Name"
+msgstr "Guruh nomi"
+
+#: src/widgets/kdebugsettingsdialog.cpp:230
+#, kde-format
+msgid "Name:"
+msgstr "Nomi:"
+
+#: src/widgets/kdebugsettingsdialog.cpp:235
+#, kde-format
+msgid ""
+"<b>'%1'</b> is already used as a group name.\n"
+"Please save as another name."
+msgstr ""
+"<b>«%1»</b> allaqaçon guruh nomi sifatida işlatilgan.\n"
+"Iltimos, boşqa nom bilan saqlang."
+
+#: src/widgets/kdebugsettingsdialog.cpp:244
+#, kde-format
+msgid "Can not save as empty name. Please use a new one."
+msgstr "Böş nom bilan saqlab bölmaydi. Iltimos, yangi nomdan foydalaning."
+
+#: src/widgets/kdebugsettingsdialog.cpp:251
+#, kde-format
+msgctxt "@title:window"
+msgid "Save As"
+msgstr "Boşqaça saqlaş"
+
+#: src/widgets/kdebugsettingsdialog.cpp:251
+#: src/widgets/kdebugsettingsdialog.cpp:260
+#, kde-format
+msgid "KDebugSettings File (*.kdebugsettingsrules)"
+msgstr "KDebugSettings fayli (*.kdebugsettingsrules)"
+
+#: src/widgets/kdebugsettingsdialog.cpp:260
+#, kde-format
+msgctxt "@title:window"
+msgid "Load Debug Settings Files"
+msgstr "Sozlaş parametrlari fayllarini yuklaş"
+
+#: src/widgets/loadgroupmenu.cpp:22
+#, kde-format
+msgid "Load Group"
+msgstr "Guruhni yuklaş"
+
+#: src/widgets/loadgroupmenu.cpp:67
+#, kde-format
+msgctxt "@action"
+msgid "Manage Group"
+msgstr "Guruhni boşqariş"
+
+#: src/widgets/loadtoolbutton.cpp:21
+#, kde-format
+msgid "Load…"
+msgstr "Yuklaş…"
+
+#: src/widgets/loadtoolbutton.cpp:25
+#, kde-format
+msgctxt "@action"
+msgid "Load From File…"
+msgstr "Fayldan yuklaş…"
+
+#: src/widgets/previewgeneratedfiledialog.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "Preview Generated File"
+msgstr "Yaratilgan faylni oldindan köriş"
+
+#: src/widgets/qtloggingfilechangedwarning.cpp:16
+#, kde-format
+msgid "qtlogging.ini was changed. Do you want to reload it?"
+msgstr "qtlogging.ini özgartirildi. Uni qayta yuklaşni xohlaysizmi?"
+
+#: src/widgets/qtloggingfilechangedwarning.cpp:19
+#, kde-format
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: src/widgets/savetoolbutton.cpp:21
+#, kde-format
+msgctxt "@action"
+msgid "Save As File…"
+msgstr "Fayl sifatida saqlaş…"
+
+#: src/widgets/savetoolbutton.cpp:24
+#, kde-format
+msgctxt "@action"
+msgid "Save As Group…"
+msgstr "Guruh sifatida saqlaş…"
