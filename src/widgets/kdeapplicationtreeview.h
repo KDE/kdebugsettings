@@ -11,6 +11,7 @@
 
 class KDEApplicationLoggingCategoryModel;
 class KDEApplicationLoggingCategoryProxyModel;
+class KDEApplicationListViewDelegate;
 class LIBKDEBUGSETTINGS_EXPORT_TEST_EXPORT KDEApplicationTreeView : public QTreeView
 {
     Q_OBJECT
@@ -35,4 +36,5 @@ private:
     LIBKDEBUGSETTINGS_NO_EXPORT void changeCategoryType(LoggingCategory::LoggingType type);
     KDEApplicationLoggingCategoryModel *mKdeApplicationLoggingCategoryModel = nullptr;
     KDEApplicationLoggingCategoryProxyModel *const mKdeApplicationLoggingCategoryProxyModel;
+    KDEApplicationListViewDelegate *const mDelegate;
 };

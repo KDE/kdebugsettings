@@ -209,6 +209,7 @@ void KDebugSettingsDialog::slotInsertCategories()
     if (!path.isEmpty()) {
         const KdeLoggingCategory::List insertCategoriesList = KDebugSettingsUtil::readLoggingCategoriesForInserting(path, mCategoriesList);
         LoggingCategory::List newCategories;
+        newCategories.reserve(insertCategoriesList.count());
         for (const KdeLoggingCategory &cat : std::as_const(insertCategoriesList)) {
             LoggingCategory loggingCat;
             loggingCat.description = cat.description;

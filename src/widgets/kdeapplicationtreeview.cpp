@@ -15,6 +15,7 @@ using namespace Qt::Literals::StringLiterals;
 KDEApplicationTreeView::KDEApplicationTreeView(KDEApplicationLoggingCategoryProxyModel *proxyModel, QWidget *parent)
     : QTreeView(parent)
     , mKdeApplicationLoggingCategoryProxyModel(proxyModel)
+    , mDelegate(new KDEApplicationListViewDelegate(this))
 {
     header()->hide();
     setRootIsDecorated(false);
@@ -38,7 +39,7 @@ void KDEApplicationTreeView::setLoggingCategoryModel(KDEApplicationLoggingCatego
     hideColumn(KDEApplicationLoggingCategoryModel::LoggingTypeRole);
     hideColumn(KDEApplicationLoggingCategoryModel::CategoryRole);
     hideColumn(KDEApplicationLoggingCategoryModel::GeneratedToolTipRole);
-    setItemDelegateForColumn(KDEApplicationLoggingCategoryModel::LoggingTypeStrRole, new KDEApplicationListViewDelegate(this));
+    setItemDelegateForColumn(KDEApplicationLoggingCategoryModel::LoggingTypeStrRole, mDelegate);
     resizeColumnToContents(KDEApplicationLoggingCategoryModel::DescriptionRole);
 }
 

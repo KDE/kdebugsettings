@@ -11,9 +11,6 @@
 #include <QMetaType>
 #include <QString>
 struct LIBKDEBUGSETTINGSCORE_EXPORT_TEST_EXPORT RenameCategory {
-public:
-    RenameCategory() = default;
-
     using List = QList<RenameCategory>;
     [[nodiscard]] bool operator==(const RenameCategory &other) const = default;
     [[nodiscard]] bool isValid() const;
