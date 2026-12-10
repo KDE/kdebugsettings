@@ -27,8 +27,8 @@ public:
     void setLoggingCategoriesName(const QStringList &loggingCategoriesName);
 
     [[nodiscard]] bool canStart() const;
-    [[nodiscard]] bool debugModeIsValid(const QString &value) const;
-    [[nodiscard]] LoggingCategory::LoggingType convertDebugModeToLoggingType(const QString &value) const;
+    [[nodiscard]] static bool debugModeIsValid(const QString &value);
+    [[nodiscard]] static LoggingCategory::LoggingType convertDebugModeToLoggingType(const QString &value);
     void setWithoutArguments(bool b);
     [[nodiscard]] bool withoutArguments() const;
 

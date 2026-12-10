@@ -93,7 +93,7 @@ bool ChangeDebugModeJob::start() const
     return true;
 }
 
-LoggingCategory::LoggingType ChangeDebugModeJob::convertDebugModeToLoggingType(const QString &value) const
+LoggingCategory::LoggingType ChangeDebugModeJob::convertDebugModeToLoggingType(const QString &value)
 {
     if (value == "Full"_L1) {
         return LoggingCategory::LoggingType::All;
@@ -139,7 +139,7 @@ void ChangeDebugModeJob::setLoggingCategoriesName(const QStringList &loggingCate
     mLoggingCategoriesName = loggingCategoryName;
 }
 
-bool ChangeDebugModeJob::debugModeIsValid(const QString &value) const
+bool ChangeDebugModeJob::debugModeIsValid(const QString &value)
 {
     if (convertDebugModeToLoggingType(value) == LoggingCategory::LoggingType::Undefined) {
         return false;
