@@ -16,8 +16,6 @@ target_sources(
 target_link_libraries(
     kcm_debugsettings
     PRIVATE
-        Qt::Gui
-        Qt::Quick
         Qt::Qml
         KF6::I18n
         KF6::KCMUtilsQuick
