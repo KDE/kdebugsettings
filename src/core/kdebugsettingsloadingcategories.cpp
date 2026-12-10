@@ -86,7 +86,7 @@ void KDebugSettingsLoadingCategories::readCategoriesFiles(const QString &path)
         // TODO
     }
 
-    mEnvironmentrules = QString::fromLatin1(qgetenv("QT_LOGGING_RULES"));
+    mEnvironmentrules = qEnvironmentVariable("QT_LOGGING_RULES");
     // qt logging.ini
     LoadCategoriesJob job;
     job.setFileName(path);
