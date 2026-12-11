@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 22:37+0000\n"
+"POT-Creation-Date: 2026-12-10 20:25+0000\n"
 "PO-Revision-Date: 2026-10-01 01:38+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -501,29 +501,29 @@ msgstr "插入類別"
 msgid "Categories Files"
 msgstr "類別檔案"
 
-#: src/widgets/kdebugsettingsdialog.cpp:222
+#: src/widgets/kdebugsettingsdialog.cpp:223
 #, kde-format
 msgid "Categories from file '%1' inserted."
 msgstr "已插入來自檔案 '%1' 的類別。"
 
-#: src/widgets/kdebugsettingsdialog.cpp:222
+#: src/widgets/kdebugsettingsdialog.cpp:223
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Categories"
 msgstr "插入類別"
 
-#: src/widgets/kdebugsettingsdialog.cpp:230
+#: src/widgets/kdebugsettingsdialog.cpp:231
 #, kde-format
 msgctxt "@title:window"
 msgid "Group Name"
 msgstr "群組名稱"
 
-#: src/widgets/kdebugsettingsdialog.cpp:230
+#: src/widgets/kdebugsettingsdialog.cpp:231
 #, kde-format
 msgid "Name:"
 msgstr "名稱："
 
-#: src/widgets/kdebugsettingsdialog.cpp:235
+#: src/widgets/kdebugsettingsdialog.cpp:236
 #, kde-format
 msgid ""
 "<b>'%1'</b> is already used as a group name.\n"
@@ -532,24 +532,24 @@ msgstr ""
 "<b>'%1'</b> 與既存的群組名稱衝突。\n"
 "請另存為其他名稱。"
 
-#: src/widgets/kdebugsettingsdialog.cpp:244
+#: src/widgets/kdebugsettingsdialog.cpp:245
 #, kde-format
 msgid "Can not save as empty name. Please use a new one."
 msgstr "無法另存為空白名稱。請選擇一個新的。"
 
-#: src/widgets/kdebugsettingsdialog.cpp:251
+#: src/widgets/kdebugsettingsdialog.cpp:252
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
 msgstr "另存為"
 
-#: src/widgets/kdebugsettingsdialog.cpp:251
-#: src/widgets/kdebugsettingsdialog.cpp:260
+#: src/widgets/kdebugsettingsdialog.cpp:252
+#: src/widgets/kdebugsettingsdialog.cpp:261
 #, kde-format
 msgid "KDebugSettings File (*.kdebugsettingsrules)"
 msgstr "KDebugSettings 檔案 (*.kdebugsettingsrules)"
 
-#: src/widgets/kdebugsettingsdialog.cpp:260
+#: src/widgets/kdebugsettingsdialog.cpp:261
 #, kde-format
 msgctxt "@title:window"
 msgid "Load Debug Settings Files"
