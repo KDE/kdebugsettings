@@ -18,12 +18,12 @@
 #include <QVBoxLayout>
 #include <QWindow>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myGroupManagementDialogGroupName[] = "GroupManagementDialog";
+constexpr auto myGroupManagementDialogGroupName = "GroupManagementDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 GroupManagementDialog::GroupManagementDialog(QWidget *parent)
     : QDialog(parent)
     , mGroupManagementWidget(new GroupManagementWidget(this))
@@ -51,14 +51,14 @@ void GroupManagementDialog::readConfig()
     create(); // ensure a window is created
     const qreal scaleFactor = windowHandle()->screen()->devicePixelRatio();
     windowHandle()->resize(QSize(400 * scaleFactor, 300 * scaleFactor));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myGroupManagementDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myGroupManagementDialogGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void GroupManagementDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myGroupManagementDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myGroupManagementDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

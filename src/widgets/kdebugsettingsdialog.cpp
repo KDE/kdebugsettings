@@ -39,11 +39,11 @@
 #include <KHelpMenu>
 #include <QScreen>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr char KDebugSettingsDialogGroupName[] = "KDebugSettingsDialog";
+constexpr auto KDebugSettingsDialogGroupName = "KDebugSettingsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 KDebugSettingsDialog::KDebugSettingsDialog(QWidget *parent)
     : QDialog(parent)
     , mTabWidget(new QTabWidget(this))
@@ -142,14 +142,14 @@ void KDebugSettingsDialog::readConfig()
     create(); // ensure a window is created
     const qreal scaleFactor = windowHandle()->screen()->devicePixelRatio();
     windowHandle()->resize(QSize(600 * scaleFactor, 300 * scaleFactor));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(KDebugSettingsDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), KDebugSettingsDialogGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void KDebugSettingsDialog::saveConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(KDebugSettingsDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), KDebugSettingsDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

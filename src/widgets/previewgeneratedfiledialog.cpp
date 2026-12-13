@@ -15,12 +15,12 @@
 #include <QVBoxLayout>
 #include <QWindow>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myGroupPreviewDialogName[] = "PreviewDialog";
+constexpr auto myGroupPreviewDialogName = "PreviewDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 PreviewGeneratedFileDialog::PreviewGeneratedFileDialog(QWidget *parent)
     : QDialog(parent)
     , mPreviewGeneratedFileWidget(new PreviewGeneratedFileWidget(this))
@@ -52,14 +52,14 @@ void PreviewGeneratedFileDialog::readConfig()
     create(); // ensure a window is created
     const qreal scaleFactor = windowHandle()->screen()->devicePixelRatio();
     windowHandle()->resize(QSize(400 * scaleFactor, 300 * scaleFactor));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myGroupPreviewDialogName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myGroupPreviewDialogName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void PreviewGeneratedFileDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myGroupPreviewDialogName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myGroupPreviewDialogName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
