@@ -42,30 +42,21 @@ bool ChangeDebugModeJob::start() const
     // The category names are matched exactly: a substring match would make
     // "--debug-mode Full foo" change foobar too.
     bool foundCategory = mWithoutArguments;
+
+    const auto changeLoggingType = [&](LoggingCategory::List &list) {
+        for (LoggingCategory &cat : list) {
+            if (mWithoutArguments || mLoggingCategoriesName.contains(cat.categoryName)) {
+                cat.loggingType = type;
+                foundCategory = true;
+            }
+        }
+    };
+
     LoggingCategory::List customCategories = loading.customCategories();
-    for (int i = 0, total = customCategories.count(); i < total; ++i) {
-        LoggingCategory cat = customCategories[i];
-        if (mWithoutArguments) {
-            cat.loggingType = type;
-            customCategories[i] = std::move(cat);
-        } else if (mLoggingCategoriesName.contains(cat.categoryName)) {
-            cat.loggingType = type;
-            customCategories[i] = std::move(cat);
-            foundCategory = true;
-        }
-    }
+    changeLoggingType(customCategories);
     LoggingCategory::List qtKdeCategories = loading.qtKdeCategories();
-    for (int i = 0, total = qtKdeCategories.count(); i < total; ++i) {
-        LoggingCategory cat = qtKdeCategories[i];
-        if (mWithoutArguments) {
-            cat.loggingType = type;
-            qtKdeCategories[i] = std::move(cat);
-        } else if (mLoggingCategoriesName.contains(cat.categoryName)) {
-            cat.loggingType = type;
-            qtKdeCategories[i] = std::move(cat);
-            foundCategory = true;
-        }
-    }
+    changeLoggingType(qtKdeCategories);
+
     if (!foundCategory) {
         qCWarning(KDEBUGSETTINGSCORE_LOG) << "No logging category found for" << mLoggingCategoriesName;
         return false;

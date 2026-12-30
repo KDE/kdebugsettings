@@ -52,7 +52,7 @@ void LoggingCategoryTest::shouldCreateRules_data()
 
     QTest::newRow("all") << u"foo"_s << LoggingCategory::All << u"foo=true\n"_s;
     QTest::newRow("debug") << u"foo"_s << LoggingCategory::Debug << u"foo.info=false\nfoo.debug=true\nfoo.warning=true\nfoo.critical=true\n"_s;
-    QTest::newRow("info") << u"foo"_s << LoggingCategory::Info << u"foo.info=true\nfoo.warning=true\nfoo.critical=true\nfoo.debug=false\n"_s;
+    QTest::newRow("info") << u"foo"_s << LoggingCategory::Info << u"foo.info=true\nfoo.debug=false\nfoo.warning=true\nfoo.critical=true\n"_s;
     QTest::newRow("critical") << u"foo"_s << LoggingCategory::Critical << u"foo.info=false\nfoo.debug=false\nfoo.warning=false\nfoo.critical=true\n"_s;
     QTest::newRow("warning") << u"foo"_s << LoggingCategory::Warning << u"foo.info=false\nfoo.debug=false\nfoo.warning=true\nfoo.critical=true\n"_s;
     QTest::newRow("off") << u"foo"_s << LoggingCategory::Off << u"foo.info=false\nfoo.debug=false\nfoo.warning=false\nfoo.critical=false\n"_s;

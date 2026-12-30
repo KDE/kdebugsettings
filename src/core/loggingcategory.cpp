@@ -60,6 +60,12 @@ QString LoggingCategory::generateDisplayRule() const
 QString LoggingCategory::createRule() const
 {
     QString str;
+    const auto generateRule = [&str, this](bool info, bool debug, bool warning, bool critical) {
+        str = categoryName + u".info=%1\n"_s.arg(info ? u"true"_s : u"false"_s);
+        str += categoryName + u".debug=%1\n"_s.arg(debug ? u"true"_s : u"false"_s);
+        str += categoryName + u".warning=%1\n"_s.arg(warning ? u"true"_s : u"false"_s);
+        str += categoryName + u".critical=%1\n"_s.arg(critical ? u"true"_s : u"false"_s);
+    };
     switch (loggingType) {
     case Undefined:
         break;
@@ -67,34 +73,19 @@ QString LoggingCategory::createRule() const
         str = categoryName + u"=true\n"_s;
         break;
     case Info:
-        str = categoryName + u".info=true\n"_s;
-        str += categoryName + u".warning=true\n"_s;
-        str += categoryName + u".critical=true\n"_s;
-        str += categoryName + u".debug=false\n"_s;
+        generateRule(true, false, true, true);
         break;
     case Warning:
-        str = categoryName + u".info=false\n"_s;
-        str += categoryName + u".debug=false\n"_s;
-        str += categoryName + u".warning=true\n"_s;
-        str += categoryName + u".critical=true\n"_s;
+        generateRule(false, false, true, true);
         break;
     case Debug:
-        str = categoryName + u".info=false\n"_s;
-        str += categoryName + u".debug=true\n"_s;
-        str += categoryName + u".warning=true\n"_s;
-        str += categoryName + u".critical=true\n"_s;
+        generateRule(false, true, true, true);
         break;
     case Critical:
-        str = categoryName + u".info=false\n"_s;
-        str += categoryName + u".debug=false\n"_s;
-        str += categoryName + u".warning=false\n"_s;
-        str += categoryName + u".critical=true\n"_s;
+        generateRule(false, false, false, true);
         break;
     case Off:
-        str = categoryName + u".info=false\n"_s;
-        str += categoryName + u".debug=false\n"_s;
-        str += categoryName + u".warning=false\n"_s;
-        str += categoryName + u".critical=false\n"_s;
+        generateRule(false, false, false, false);
         break;
     }
     return str;

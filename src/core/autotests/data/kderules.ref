@@ -1,9 +1,9 @@
 [Rules]
 org.kde.category0=true
 org.kde.category1.info=true
+org.kde.category1.debug=false
 org.kde.category1.warning=true
 org.kde.category1.critical=true
-org.kde.category1.debug=false
 org.kde.category2.info=false
 org.kde.category2.debug=false
 org.kde.category2.warning=true
