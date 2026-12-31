@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdebugsettings\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 20:25+0000\n"
+"POT-Creation-Date: 2026-12-30 19:36+0000\n"
 "PO-Revision-Date: 2026-09-22 08:09+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -118,52 +118,52 @@ msgstr "משמעותי"
 msgid "Off"
 msgstr "כבוי"
 
-#: src/core/kdebugsettingsutil.cpp:428 src/core/loggingcategory.cpp:147
+#: src/core/kdebugsettingsutil.cpp:428 src/core/loggingcategory.cpp:138
 #, kde-format
 msgid "Undefined"
 msgstr "לא מוגדר"
 
-#: src/core/loggingcategory.cpp:116
+#: src/core/loggingcategory.cpp:107
 #, kde-format
 msgid "Category name: %1"
 msgstr "שם קטגוריה: %1"
 
-#: src/core/loggingcategory.cpp:118
+#: src/core/loggingcategory.cpp:109
 #, kde-format
 msgid "Identifier: %1"
 msgstr "מזהה: %1"
 
-#: src/core/loggingcategory.cpp:120
+#: src/core/loggingcategory.cpp:111
 #, kde-format
 msgid "Default Severity: %1"
 msgstr "דרגת חומרה כברירת מחדל: %1"
 
-#: src/core/loggingcategory.cpp:129
+#: src/core/loggingcategory.cpp:120
 #, kde-format
 msgid "All Debug Messages"
 msgstr "כל הודעות ניפוי השגיאות"
 
-#: src/core/loggingcategory.cpp:132
+#: src/core/loggingcategory.cpp:123
 #, kde-format
 msgid "Info Messages"
 msgstr "הודעות פרטים"
 
-#: src/core/loggingcategory.cpp:135
+#: src/core/loggingcategory.cpp:126
 #, kde-format
 msgid "Warning Messages"
 msgstr "הודעות אזהרה"
 
-#: src/core/loggingcategory.cpp:138
+#: src/core/loggingcategory.cpp:129
 #, kde-format
 msgid "Debug Messages"
 msgstr "הודעות ניפוי שגיאות"
 
-#: src/core/loggingcategory.cpp:141
+#: src/core/loggingcategory.cpp:132
 #, kde-format
 msgid "Critical Messages"
 msgstr "הודעות משמעותיות"
 
-#: src/core/loggingcategory.cpp:144
+#: src/core/loggingcategory.cpp:135
 #, kde-format
 msgid "No Debug Messages"
 msgstr "ללא הודעות ניפוי שגיאות"
