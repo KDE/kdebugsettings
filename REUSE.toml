@@ -26,7 +26,7 @@ SPDX-License-Identifier = "LGPL-2.0-or-later"
 [[annotations]]
 path = ["CMakePresets.json"]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2021-2026 Laurent Montel <montel@kde.org>"
+SPDX-FileCopyrightText = "2021-2027 Laurent Montel <montel@kde.org>"
 SPDX-License-Identifier = "BSD-3-Clause"
 
 [[annotations]]
@@ -38,11 +38,11 @@ SPDX-License-Identifier = "LGPL-2.0-or-later"
 [[annotations]]
 path = ["README.md"]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Laurent Montel <montel@kde.org>"
+SPDX-FileCopyrightText = "2026-2027 Laurent Montel <montel@kde.org>"
 SPDX-License-Identifier = "CC0-1.0"
 
 [[annotations]]
 path = ["src/kcm/kcm_debugsettings.json"]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Laurent Montel <montel@kde.org>"
+SPDX-FileCopyrightText = "2026-2027 Laurent Montel <montel@kde.org>"
 SPDX-License-Identifier = "BSD-3-Clause"
